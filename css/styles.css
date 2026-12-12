@@ -320,7 +320,8 @@ textarea {
   position: relative;
   z-index: 2;
   max-width: 660px;
-  padding: 4.5rem 0;
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
 }
 
 .hero__badge {
@@ -988,7 +989,7 @@ textarea {
 .site-footer {
   background: var(--bg-dark);
   color: var(--text-light-muted);
-  padding: 2.5rem 0;
+  padding: 2.5rem 0 5.5rem;
   font-size: 0.88rem;
   border-top: 1px solid var(--border);
 }
@@ -1054,6 +1055,8 @@ textarea {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    order: 3;
+    flex-shrink: 0;
   }
 
   .nav-links {
@@ -1074,8 +1077,23 @@ textarea {
     display: flex;
   }
 
+  .brand__name {
+    font-size: 1.12rem;
+  }
+
+  .brand__sub {
+    font-size: 0.62rem;
+  }
+
+  .nav-actions {
+    order: 2;
+    margin-left: auto;
+  }
+
   .nav-actions .btn {
-    display: none;
+    padding: 0.42rem 0.78rem;
+    font-size: 0.76rem;
+    white-space: nowrap;
   }
 
   .info-strip__grid,

@@ -19,8 +19,19 @@
     });
   }
 
-  // IntersectionObserver staggered scroll reveal
-  const revealEls = document.querySelectorAll(".reveal");
+  // IntersectionObserver staggered scroll reveal with anchor/fallback safety
+  const revealEls = Array.from(document.querySelectorAll(".reveal"));
+  function revealVisibleInViewport() {
+    const cutoff = window.innerHeight + 160;
+    revealEls.forEach((el) => {
+      if (el.classList.contains("is-visible")) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= cutoff) {
+        el.classList.add("is-visible");
+      }
+    });
+  }
+
   if ("IntersectionObserver" in window && revealEls.length) {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -31,10 +42,17 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+      { threshold: 0.01, rootMargin: "0px 0px 140px 0px" }
     );
 
     revealEls.forEach((el) => observer.observe(el));
+    window.addEventListener("scroll", revealVisibleInViewport, { passive: true });
+    window.addEventListener("hashchange", () => setTimeout(revealVisibleInViewport, 80));
+    // Ensure anchor jumps and tall viewports never leave cards/buttons invisible
+    setTimeout(revealVisibleInViewport, 200);
+    setTimeout(() => {
+      revealEls.forEach((el) => el.classList.add("is-visible"));
+    }, 1500);
   } else {
     revealEls.forEach((el) => el.classList.add("is-visible"));
   }
