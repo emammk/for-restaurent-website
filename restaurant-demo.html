@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Malabar Spice House | Kozhikode Restaurant Demo</title>
+    <meta
+      name="description"
+      content="Authentic Kozhikode Dum Biryani, coastal Kerala seafood, flaky Malabar parotta, and evening Sulaimani chai near Beach Road, Kozhikode."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Optional Demo Banner (controlled by SITE_CONFIG.demoBanner.enabled) -->
+    <div class="demo-bar" id="demo-bar" hidden>
+      <div class="demo-bar__inner">
+        <span class="demo-bar__tag">
+          <span class="demo-bar__dot" aria-hidden="true"></span>
+          <span id="demo-bar-text"></span>
+        </span>
+        <div style="display: flex; align-items: center; gap: 1rem">
+          <a class="demo-bar__cta" href="index.html" style="color: #dfd3be">← Studio Home</a>
+          <a class="demo-bar__cta" id="demo-bar-cta" href="#whatsapp-enquiry"></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand">
+          <span class="brand__name" id="brand-name">Malabar Spice House</span>
+          <span class="brand__sub" id="brand-sub">Kozhikode • Est. 2018</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          ☰
+        </button>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#whatsapp-enquiry" class="btn btn--whatsapp btn--sm">WhatsApp Enquiry</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Home / Hero Section -->
+      <section class="hero" id="home">
+        <img
+          id="hero-img"
+          class="hero__bg"
+          src="assets/images/hero-malabar.jpg"
+          alt="Authentic Malabar feast featuring Kozhikode dum biryani, clay-pot fish curry, and parotta"
+        />
+        <div class="hero__overlay" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <span class="hero__badge" id="hero-badge">Coastal Malabar Kitchen • Beach Road, Kozhikode</span>
+          <h1 class="hero__title" id="hero-title">The Soul of Kozhikode on Every Plate</h1>
+          <p class="hero__subtitle" id="hero-subtitle">
+            Slow-cooked Malabar dum biryani, fresh coastal catch roasted in banana leaves, and crispy evening snacks paired with hot Sulaimani chai.
+          </p>
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--primary">Explore Menu</a>
+            <a href="#whatsapp-enquiry" class="btn btn--outline-light">Enquire on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Info Strip -->
+      <div class="info-strip" aria-label="Restaurant quick details">
+        <div class="container info-strip__grid">
+          <div class="info-pill">
+            <span class="info-pill__icon" aria-hidden="true">📍</span>
+            <div>
+              <span class="info-pill__label">Location</span>
+              <span class="info-pill__value" id="strip-location">Beach Road, Kozhikode</span>
+            </div>
+          </div>
+          <div class="info-pill">
+            <span class="info-pill__icon" aria-hidden="true">🕒</span>
+            <div>
+              <span class="info-pill__label">Open Daily</span>
+              <span class="info-pill__value" id="strip-hours">11:30 AM – 11:00 PM</span>
+            </div>
+          </div>
+          <div class="info-pill">
+            <span class="info-pill__icon" aria-hidden="true">💬</span>
+            <div>
+              <span class="info-pill__label">Direct Orders & Queries</span>
+              <span class="info-pill__value" id="strip-phone">+91 81369 51065</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Section -->
+      <section class="section" id="about">
+        <div class="container about-grid">
+          <div class="about-media">
+            <img
+              id="about-img"
+              src="assets/images/interior-dining.jpg"
+              alt="Warm teak wood and brass-lit interior dining hall at Malabar Spice House in Kozhikode"
+              loading="lazy"
+            />
+            <span class="about-media__badge" id="about-city-badge">Kozhikode (Calicut), Kerala</span>
+          </div>
+
+          <div class="about-text">
+            <span class="eyebrow">Our Story</span>
+            <h2 class="section-title" id="about-title">Rooted in Kozhikode’s Culinary Heritage</h2>
+            <div id="about-paragraphs"></div>
+            <div class="highlights-list" id="about-highlights"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section class="section section--warm" id="menu">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Digital Menu</span>
+            <h2 class="section-title">Fresh from Our Malabar Kitchen</h2>
+            <p class="section-desc">
+              Browse our signature Kozhikode dishes, filter by category or vegetarian preference, and tap any dish to send an enquiry directly on WhatsApp.
+            </p>
+          </div>
+
+          <div class="menu-controls">
+            <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Menu categories"></div>
+
+            <div class="menu-filters-right">
+              <label class="veg-toggle">
+                <input type="checkbox" id="veg-only-toggle" />
+                <span>Veg Only</span>
+              </label>
+              <label for="menu-search" class="sr-only">Search menu dishes</label>
+              <input
+                type="search"
+                id="menu-search"
+                class="search-input"
+                placeholder="Search biryani, karimeen..."
+              />
+            </div>
+          </div>
+
+          <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section class="section" id="gallery">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <span class="eyebrow">Food & Ambience</span>
+            <h2 class="section-title">Inside Malabar Spice House</h2>
+            <p class="section-desc">
+              A glimpse of our kitchen creations, coastal specials, and welcoming family dining space in Kozhikode.
+            </p>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- Contact & WhatsApp Enquiry Section -->
+      <section class="section section--warm" id="contact">
+        <div class="container contact-grid">
+          <!-- Contact Details -->
+          <div class="contact-card">
+            <span class="eyebrow">Visit or Call</span>
+            <h2 class="section-title">Find Us in Kozhikode</h2>
+            <p class="section-desc">
+              Drop by for lunch, evening chai with snacks, or family dinner near the Kozhikode seafront.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <strong>Address</strong>
+                <p id="contact-address-1">Near Lions Park, Beach Road</p>
+                <p id="contact-address-2">Kozhikode (Calicut), Kerala 673001</p>
+              </div>
+
+              <div class="contact-item">
+                <strong>Phone & WhatsApp</strong>
+                <p><a id="contact-phone-link" href="tel:+918136951065">+91 81369 51065</a></p>
+              </div>
+
+              <div class="contact-item">
+                <strong>Email</strong>
+                <p><a id="contact-email-link" href="mailto:emamrizzly@gmail.com">emamrizzly@gmail.com</a></p>
+              </div>
+
+              <div class="contact-item">
+                <strong>Opening Hours</strong>
+                <ul class="hours-list" id="contact-hours"></ul>
+              </div>
+            </div>
+
+            <div class="contact-links">
+              <a
+                id="contact-maps-link"
+                class="btn btn--primary btn--sm"
+                href="https://www.google.com/maps/search/?api=1&query=Beach+Road+Kozhikode+Kerala"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open in Google Maps
+              </a>
+              <a
+                id="contact-ig-link"
+                class="btn btn--outline-dark btn--sm"
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram <span id="contact-ig-handle">@malabarspice.clt</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- WhatsApp Enquiry Form -->
+          <div class="enquiry-card" id="whatsapp-enquiry">
+            <span class="eyebrow">Direct WhatsApp Enquiry</span>
+            <h2 class="section-title">Message Us on WhatsApp</h2>
+            <p class="section-desc">
+              Ask about today’s specials, takeaway parcel orders, group seating, or catering trays.
+            </p>
+
+            <form class="form-grid" id="wa-enquiry-form">
+              <div class="form-row">
+                <div class="field">
+                  <label for="wa-name">Your Name</label>
+                  <input type="text" id="wa-name" name="name" placeholder="e.g., Arjun Nair" required />
+                </div>
+                <div class="field">
+                  <label for="wa-phone">Mobile Number</label>
+                  <input type="tel" id="wa-phone" name="phone" placeholder="e.g., 98765 43210" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="wa-type">Enquiry Type</label>
+                  <select id="wa-type" name="type">
+                    <option value="Takeaway / Parcel Order">Takeaway / Parcel Order</option>
+                    <option value="Table / Group Seating Enquiry">Table / Group Seating Enquiry</option>
+                    <option value="Menu & Today's Specials">Menu &amp; Today's Specials</option>
+                    <option value="Bulk / Family Pack Enquiry">Bulk / Family Pack Enquiry</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="wa-guests">Guests / Pack Size (Optional)</label>
+                  <input type="text" id="wa-guests" name="guests" placeholder="e.g., 4 people or 2 biryanis" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="wa-message">Message / Dish Details</label>
+                <textarea
+                  id="wa-message"
+                  name="message"
+                  rows="3"
+                  placeholder="Tell us what you'd like to enquire about..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--whatsapp">
+                Send Enquiry on WhatsApp
+              </button>
+            </form>
+
+            <p class="enquiry-note">
+              Note: This sends a direct WhatsApp message for manual confirmation by our staff and is not an automated reservation system.
+            </p>
+
+            <div class="wa-preview-box" id="wa-preview-box" role="status"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <span class="footer-brand" id="footer-brand">Malabar Spice House</span>
+          <p id="footer-tagline" style="margin: 0.25rem 0 0">Authentic Kozhikode Flavours, Served Fresh Daily</p>
+        </div>
+        <div>
+          <span id="footer-copy">© 2026 Malabar Spice House • Kozhikode, Kerala</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Quick WhatsApp Button -->
+    <a
+      id="wa-float-link"
+      class="wa-float"
+      href="#whatsapp-enquiry"
+      aria-label="Enquire on WhatsApp"
+    >
+      <span aria-hidden="true">💬</span>
+      <span class="wa-float__label">WhatsApp</span>
+    </a>
+
+    <!-- Gallery Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="lightbox__dialog">
+        <button class="lightbox__close" id="lightbox-close" aria-label="Close image preview">×</button>
+        <img class="lightbox__img" id="lightbox-img" src="" alt="" />
+        <div class="lightbox__bar">
+          <div>
+            <strong id="lightbox-title"></strong>
+            <div id="lightbox-caption" style="font-size: 0.85rem; color: #c9bfb5"></div>
+          </div>
+          <div style="display: flex; gap: 0.5rem">
+            <button type="button" class="btn btn--outline-light btn--sm" id="lightbox-prev">Prev</button>
+            <button type="button" class="btn btn--outline-light btn--sm" id="lightbox-next">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/site-config.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
